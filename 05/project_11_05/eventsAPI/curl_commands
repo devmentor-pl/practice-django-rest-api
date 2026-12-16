@@ -1,0 +1,15 @@
+POST
+'{"name": "Hackathon","date": "2025-01-01","location": "Warszawa"}' | curl.exe -X POST -H "Content-Type: application/json" --data-binary '@-' http://localhost:8000/api/events/
+'{"name": "Targi pracy IT","date": "2025-01-02","location": "Gdańsk"}' | curl.exe -X POST -H "Content-Type: application/json" --data-binary '@-' http://localhost:8000/api/events/
+'{"name": "Data Science wydarzenie","date": "2026-12-14","location": "Gdańsk"}' | curl.exe -X POST -H "Content-Type: application/json" --data-binary '@-' http://localhost:8000/api/events/
+'{"name": "Agenci atakują! Hackathon","date": "2026-12-16","location": "Kraków"}' | curl.exe -X POST -H "Content-Type: application/json" --data-binary '@-' http://localhost:8000/api/events/
+
+GET
+curl.exe -X GET http://localhost:8000/api/events/
+curl.exe -X GET http://localhost:8000/api/events/1/
+
+PUT
+'{"name": "Hackathon","date": "2027-01-01","location": "Warszawa"}' | curl.exe -X PUT -H "Content-Type: application/json" --data-binary '@-' http://localhost:8000/api/events/1/
+
+DELETE
+curl.exe -X DELETE -H "Content-Type: application/json" http://localhost:8000/api/events/3/

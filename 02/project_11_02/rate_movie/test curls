@@ -1,0 +1,5 @@
+'{"movie": "Incepcja", "rating": 7}' | curl.exe -X POST -H "Content-Type: application/json" --data-binary '@-' http://localhost:8000/api/rate/
+'{"movie": "Incepcja", "rating": 11}' | curl.exe -X POST -H "Content-Type: application/json" --data-binary '@-' http://localhost:8000/api/rate/ 
+'{"movie": "Incepcja", "rating": 7.7}' | curl.exe -X POST -H "Content-Type: application/json" --data-binary '@-' http://localhost:8000/api/rate/
+'{"movie": "", "rating": 7}' | curl.exe -X POST -H "Content-Type: application/json" --data-binary '@-' http://localhost:8000/api/rate/
+'{"movie": "Incepcja", "": 7}' | curl.exe -X POST -H "Content-Type: application/json" --data-binary '@-' http://localhost:8000/api/rate/   

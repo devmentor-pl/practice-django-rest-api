@@ -1,0 +1,5 @@
+'{"title": "Spaghetti", "ingredients": ["Makaron", "Sos pomidorowy", "Cebula", "Czosnek"]}' | curl.exe -X POST -H "Content-Type: application/json" --data-binary '@-' http://localhost:8000/api/recipes/
+
+'{"title": "Kanapka", "ingredients": ["Chleb", "Masło", "Ser"]}' | curl.exe -X POST -H "Content-Type: application/json" --data-binary '@-' http://localhost:8000/api/recipes/
+
+'{"title": "Sernik", "ingredients": ["Twaróg", "Masło", "Jajka", "Mąka"]}' | curl.exe -X POST -H "Content-Type: application/json" --data-binary '@-' http://localhost:8000/api/recipes/
