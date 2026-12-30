@@ -1,0 +1,19 @@
+POST
+{"name": "Hackathon","date": "2025-01-01","location": "Warszawa"}
+{"name": "Targi pracy IT","date": "2025-01-02","location": "Gdańsk"}
+{"name": "Data Science wydarzenie","date": "2026-12-14","location": "Gdańsk"}
+{"name": "Agenci atakują! Hackathon","date": "2026-12-16","location": "Kraków"}
+
+GET
+http://localhost:8000/api/events/
+http://localhost:8000/api/events/1/
+
+PUT
+{"name": "Hackathon","date": "2026-12-21","location": "Warszawa"}
+	http://localhost:8000/api/events/1/
+
+DELETE
+http://localhost:8000/api/events/3/
+
+GET - Recent
+	http://localhost:8000/api/events/recent/
